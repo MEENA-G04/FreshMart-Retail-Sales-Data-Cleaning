@@ -1,0 +1,22 @@
+OrderID,OrderDate,CustomerName,Category,Quantity,UnitPrice,Discount,PaymentMethod,OrderStatus,TotalAmount
+5001,2026-02-01,Ananya Rao,Electronics,1,15000,0.1,UPI,Delivered,13500.0
+5002,2026-02-01,Karthik Menon,Groceries,4,250,0.0,Card,Delivered,1000.0
+5003,2026-02-02,Priya Nair,Clothing,2,1200,0.05,Net Banking,Pending,2280.0
+5004,2026-02-02,Rahul Verma,Electronics,1,22000,0.0,Cash,Delivered,22000.0
+5005,2026-02-03,Divya Krishnan,Groceries,5,180,0.0,UPI,Delivered,900.0
+5006,2026-02-03,Suresh Babu,Clothing,3,850,0.0,Cash,Cancelled,2550.0
+5007,2026-02-04,Meera Iyer,Home Decor,2,1400,0.15,Net Banking,Delivered,2380.0
+5008,2026-02-04,Arjun Das,Electronics,1,8500,0.0,Card,Delivered,8500.0
+5009,2026-02-05,Neha Sharma,Groceries,6,120,0.05,UPI,Delivered,684.0
+5010,2026-02-05,Vikram Joshi,Clothing,2,1999,0.0,Cash,Returned,3998.0
+5011,2026-02-06,Kiran Patel,Home Decor,1,3200,0.0,Net Banking,Delivered,3200.0
+5012,2026-02-06,Pooja Reddy,Electronics,2,4500,0.1,UPI,Delivered,8100.0
+5013,2026-02-07,Rohan Kulkarni,Groceries,3,310,0.0,Card,Delivered,930.0
+5014,2026-02-07,Sneha Gupta,Clothing,1,2400,0.05,Net Banking,Pending,2280.0
+5015,2026-02-08,Amit Singh,Home Decor,2,950,0.0,Cash,Delivered,1900.0
+5016,2026-02-08,Kavya Nair,Electronics,1,12500,0.2,Card,Cancelled,10000.0
+5017,2026-02-09,Deepak Raj,Groceries,4,220,0.0,Net Banking,Delivered,880.0
+5018,2026-02-09,Anitha Mohan,Clothing,3,1100,0.1,UPI,Delivered,2970.0
+5019,2026-02-10,Manoj Kumar,Home Decor,1,2800,0.0,Net Banking,Pending,2800.0
+5020,2026-02-10,Shreya Bose,Electronics,2,6400,0.0,Card,Delivered,12800.0
+5021,2026-02-11,Tarun Mehta,Groceries,5,160,0.05,UPI,Delivered,760.0

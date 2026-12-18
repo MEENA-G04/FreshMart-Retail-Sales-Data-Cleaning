@@ -1,0 +1,25 @@
+OrderID,OrderDate,CustomerName,Category,Quantity,UnitPrice,Discount,PaymentMethod,OrderStatus
+5001,2026-02-01,  ananya   rao ,Electronics,1,15000,0.10,upi,delivered
+5002,2026-02-01,Karthik Menon,Groceries,4,250,,  CARD ,Delivered
+5003,2026-02-02,  priya   nair ,Clothing,2,1200,0.05,net banking,Pending
+5004,2026-02-02,Rahul Verma,Electronics,1,22000,0.00,Cash,Delivered
+5001,2026-02-01,  ananya   rao ,Electronics,1,15000,0.10,upi,delivered
+5005,2026-02-03,divya krishnan,Groceries,5,180,,UPI,delivered
+5006,2026-02-03,Suresh Babu,Clothing,3,850,0.00,  cash  ,cancelled
+5007,2026-02-04,  meera iyer ,Home Decor,2,1400,0.15,Net  Banking,Delivered
+5008,2026-02-04,Arjun Das,Electronics,1,8500,,card,Delivered
+5009,2026-02-05,neha sharma,Groceries,6,120,0.05,Upi ,Delivered
+5005,2026-02-03,divya krishnan,Groceries,5,180,,UPI,delivered
+5010,2026-02-05,Vikram Joshi,Clothing,2,1999,,CASH,Returned
+5011,2026-02-06,  kiran   patel ,Home Decor,1,3200,0.00,netbanking,Delivered
+5012,2026-02-06,Pooja Reddy,Electronics,2,4500,0.10,  UPI,delivered
+5013,2026-02-07,Rohan Kulkarni,Groceries,3,310,,Card,Delivered
+5014,2026-02-07,sneha gupta,Clothing,1,2400,0.05,Net Banking ,pending
+5012,2026-02-06,Pooja Reddy,Electronics,2,4500,0.10,  UPI,delivered
+5015,2026-02-08,  amit   singh ,Home Decor,2,950,,cash,Delivered
+5016,2026-02-08,Kavya Nair,Electronics,1,12500,0.20,CARD,Cancelled
+5017,2026-02-09,Deepak Raj,Groceries,4,220,,Net   Banking,Delivered
+5018,2026-02-09,anitha mohan,Clothing,3,1100,0.10,upi ,Delivered
+5019,2026-02-10,Manoj Kumar,Home Decor,1,2800,,Net Banking,pending
+5020,2026-02-10,  shreya   bose ,Electronics,2,6400,0.00,Card ,Delivered
+5021,2026-02-11,Tarun Mehta,Groceries,5,160,0.05,UPI ,delivered
